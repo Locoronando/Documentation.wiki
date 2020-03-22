@@ -55,11 +55,11 @@ Wird keiner dieser Fehler geworfen, so wird das übergebene Objekt in der Datenb
 Um einen Nutzer (Händler oder Kunden) anzumelden, werden drei verschiedene Daten in Form eines JSON Objektes `TokenRequest` benötigt:
 
 ```json
-   { 
+{ 
   "username": "Nutzername", 
   "password": "password", 
   "type": DEALER
-  }
+}
 ```
 Der `username` ist der angegebene Nutzername des jeweiligen Nutzers.
 Das `password` ist das angegebene Passwort des jeweiligen Nutzers.
