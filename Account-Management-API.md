@@ -9,13 +9,13 @@ Um einen Händler zu registrieren, muss eine Anfrage an `/register/dealer` gesen
 	"email":"test-email@gmail.com",
 	"password":"password",
 	"address": 
-	{
+	         {
 		"street":"Musterstraße",
 		"houseNumber":"1",
 		"postalCode":"28357",
 		"city":"Bremen"
-	}
-}
+	        }
+        }
  ```
 
 Wichtig hierbei ist, dass sowohl `ownerName`, `shopName` als auch `email` einzigartig zu wählen sind. Ansonsten können folgende Fehler auftauchen:
@@ -35,13 +35,13 @@ Um einen Kunden zu registrieren, muss eine Anfrage an `/register/customer` gesen
 	"email":"test-email@gmail.com",
 	"password":"password",
 	"address": 
-	{
+	        {
 		"street":"Musterstraße",
 		"houseNumber":"1",
 		"postalCode":"28357",
 		"city":"Bremen"
-	}
-}
+	        }
+        }
  ```
 
 Wichtig hierbei ist, dass sowohl `name` als auch `email` einzigartig zu wählen sind. Ansonsten können folgende Fehler auftauchen:
@@ -55,11 +55,11 @@ Wird keiner dieser Fehler geworfen, so wird das übergebene Objekt in der Datenb
 Um einen Nutzer (Händler oder Kunden) anzumelden, werden drei verschiedene Daten in Form eines JSON Objektes `TokenRequest` benötigt:
 
 ```json
-{ 
+   { 
   "username": "Nutzername", 
   "password": "password", 
   "type": DEALER
-}
+  }
 ```
 Der `username` ist der angegebene Nutzername des jeweiligen Nutzers.
 Das `password` ist das angegebene Passwort des jeweiligen Nutzers.
